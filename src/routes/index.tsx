@@ -118,7 +118,7 @@ export function Index() {
             <div className="sobre-text reveal">
               <span className="section-tag">Quem Sou</span>
               <h2 className="section-title">
-                Bernardo Ayres da Motta,<br /><em>Psicólogo Clínico</em>
+                Bernardo Ayres da Motta,<br /><em>Psicólogo Júnior</em>
               </h2>
               <div className="divider"></div>
               <p>
