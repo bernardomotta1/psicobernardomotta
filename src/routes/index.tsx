@@ -122,24 +122,30 @@ export function Index() {
               </h2>
               <div className="divider"></div>
               <p>
-                Sou Bernardo Ayres da Motta, psicólogo clínico com Mestrado em Psicologia Clínica
-                pelo ISPA - Instituto Universitário de Ciências Psicológicas, Sociais e da
-                Vida, a realizar o Ano Profissional Júnior (APJ) pela Ordem dos Psicólogos
+                Sou Bernardo Ayres da Motta, Psicólogo Júnior, Mestre em Psicologia Clínica
+                pelo ISPA – Instituto Universitário de Ciências Psicológicas, Sociais e da
+                Vida, atualmente a realizar o Ano Profissional Júnior pela Ordem dos Psicólogos
                 Portugueses.
               </p>
               <p>
-                A minha especialização nasceu de um interesse profundo pela interligação
-                entre mente e corpo. Vivemos num mundo onde a medicina ainda tende a
-                separar o que é inseparável: quem vive com dor crónica ou doenças crónicas
-                não necessita apenas de cuidados físicos, necessita que a sua experiência
-                emocional, os seus pensamentos e o seu contexto de vida sejam igualmente
-                valorizados.
+                A minha prática nasceu do interesse pela relação entre mente e corpo. Tenho
+                como foco principal a Dor Crónica, as Doenças Crónicas e o impacto psicológico
+                de sintomas físicos persistentes.
               </p>
               <p>
-                Por isso, a minha prática baseia-se no modelo <strong>biopsicossocial</strong>:
-                uma visão integrada que reconhece que a saúde e o sofrimento resultam da
-                combinação de fatores biológicos, psicológicos e sociais. Não trato
-                diagnósticos, acompanho pessoas.
+                Acompanho também pessoas que enfrentam ansiedade, depressão, trauma, burnout
+                e outras dificuldades emocionais.
+              </p>
+              <p>
+                Acredito numa psicologia que olha para a pessoa como um todo. O objetivo não é
+                apenas aliviar sintomas, mas ajudar cada pessoa a compreender o que está a
+                acontecer, recuperar autonomia e construir uma vida que não fique definida pelo
+                sofrimento.
+              </p>
+              <p>
+                Se sente que alguma coisa na sua vida deixou de funcionar como gostaria, podemos
+                trabalhar juntos para compreender o que está a acontecer e encontrar um caminho
+                possível.
               </p>
               <div className="sobre-highlights">
                 {[
