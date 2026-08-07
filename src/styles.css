@@ -36,7 +36,7 @@
 }
 
 @layer base {
-  * { border-color: var(--border); }
+  * { border-color: var(--border); margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     background: var(--background);
