@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import bernardoPhoto from "@/assets/bernardo.png";
 
 export const Route = createFileRoute("/")({
@@ -9,6 +9,8 @@ export const Route = createFileRoute("/")({
 export function Index() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+
+  const widgetRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const reveals = document.querySelectorAll(".reveal");
@@ -27,6 +29,19 @@ export function Index() {
 
     const onScroll = () => setScrolled(window.scrollY > 40);
     window.addEventListener("scroll", onScroll);
+
+    // CozeCare booking widget
+    if (widgetRef.current && !widgetRef.current.querySelector("script")) {
+      const script = document.createElement("script");
+      script.src = "https://cozecare.com/widget.js";
+      script.async = true;
+      script.dataset.slug = "bernardo-ayres-da-motta";
+      script.dataset.height = "640";
+      script.dataset.radius = "24";
+      script.dataset.locale = "pt";
+      widgetRef.current.appendChild(script);
+    }
+
     return () => {
       observer.disconnect();
       window.removeEventListener("scroll", onScroll);
@@ -383,6 +398,19 @@ export function Index() {
         </div>
       </section>
 
+      {/* MARCAÇÕES */}
+      <section id="marcacoes">
+        <div className="container">
+          <div className="marcacoes-header reveal">
+            <span className="section-tag">Marcações</span>
+            <h2 className="section-title">Agende a sua <em>consulta</em></h2>
+            <div className="divider"></div>
+            <p>Escolha o dia e horário que lhe forem mais convenientes. O agendamento é simples, seguro e 100% online.</p>
+          </div>
+          <div className="marcacoes-widget reveal" ref={widgetRef}></div>
+        </div>
+      </section>
+
       {/* FOOTER */}
       <footer>
         <div className="container">
@@ -585,5 +613,14 @@ footer { background: var(--navy); padding: 3.5rem 0 2rem; }
   .atendimento-cta-box { position: static; }
   .container { padding: 0 1.2rem; }
   section { padding: 4rem 0; }
+}
+
+#marcacoes { background: var(--beige-light); }
+.marcacoes-header { text-align: center; max-width: 640px; margin: 0 auto 3rem; }
+.marcacoes-header p { color: var(--text-mid); font-size: 1.08rem; line-height: 1.75; font-weight: 300; }
+.marcacoes-widget { max-width: 720px; margin: 0 auto; min-height: 640px; }
+@media (max-width: 900px) {
+  .marcacoes-header { margin-bottom: 2rem; }
+  .marcacoes-widget { min-height: 520px; }
 }
 `;
