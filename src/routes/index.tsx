@@ -10,6 +10,8 @@ export function Index() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
+  const widgetRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     const reveals = document.querySelectorAll(".reveal");
     const observer = new IntersectionObserver(
@@ -27,6 +29,19 @@ export function Index() {
 
     const onScroll = () => setScrolled(window.scrollY > 40);
     window.addEventListener("scroll", onScroll);
+
+    // CozeCare booking widget
+    if (widgetRef.current && !widgetRef.current.querySelector("script")) {
+      const script = document.createElement("script");
+      script.src = "https://cozecare.com/widget.js";
+      script.async = true;
+      script.dataset.slug = "bernardo-ayres-da-motta";
+      script.dataset.height = "640";
+      script.dataset.radius = "24";
+      script.dataset.locale = "pt";
+      widgetRef.current.appendChild(script);
+    }
+
     return () => {
       observer.disconnect();
       window.removeEventListener("scroll", onScroll);
