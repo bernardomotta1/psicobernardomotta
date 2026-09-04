@@ -398,6 +398,19 @@ export function Index() {
         </div>
       </section>
 
+      {/* MARCAÇÕES */}
+      <section id="marcacoes">
+        <div className="container">
+          <div className="marcacoes-header reveal">
+            <span className="section-tag">Marcações</span>
+            <h2 className="section-title">Agende a sua <em>consulta</em></h2>
+            <div className="divider"></div>
+            <p>Escolha o dia e horário que lhe forem mais convenientes. O agendamento é simples, seguro e 100% online.</p>
+          </div>
+          <div className="marcacoes-widget reveal" ref={widgetRef}></div>
+        </div>
+      </section>
+
       {/* FOOTER */}
       <footer>
         <div className="container">
