@@ -614,4 +614,13 @@ footer { background: var(--navy); padding: 3.5rem 0 2rem; }
   .container { padding: 0 1.2rem; }
   section { padding: 4rem 0; }
 }
+
+#marcacoes { background: var(--beige-light); }
+.marcacoes-header { text-align: center; max-width: 640px; margin: 0 auto 3rem; }
+.marcacoes-header p { color: var(--text-mid); font-size: 1.08rem; line-height: 1.75; font-weight: 300; }
+.marcacoes-widget { max-width: 720px; margin: 0 auto; min-height: 640px; }
+@media (max-width: 900px) {
+  .marcacoes-header { margin-bottom: 2rem; }
+  .marcacoes-widget { min-height: 520px; }
+}
 `;
